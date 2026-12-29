@@ -1,4 +1,4 @@
-const APP_ID = "YOUR_APP_ID"; // We will get this number in Step 5
+const APP_ID = "35nhdMrxlHcKh0WxS9ozd"; // We will get this number in Step 5
 
 // 1. Send the user to Deriv's official login page when they click the button
 document.getElementById("loginBtn").addEventListener("click", () => {
