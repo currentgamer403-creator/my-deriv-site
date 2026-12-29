@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Trading Hub</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; background: #0f172a; color: #f8fafc; }
+    .card { background: #1e293b; padding: 20px; border-radius: 10px; margin-bottom: 16px; }
+    button { background: #ef4444; color: white; border: none; padding: 12px 20px; border-radius: 6px; font-size: 16px; cursor: pointer; }
+    .disclaimer { font-size: 12px; color: #94a3b8; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>My Trading Hub</h1>
+    <p>Powered by Deriv</p>
+    <button id="loginBtn">Log in with Deriv</button>
+    <p id="status">Status: Not logged in</p>
+    <p id="balance">Balance: --</p>
+  </div>
+
+  <p class="disclaimer">
+    Risk Warning: Trading derivatives and options carries a high level of risk and may result in the loss of your capital. Only trade with money you can afford to lose.
+  </p>
+
+  <script src="app.js"></script>
+</body>
+</html>
